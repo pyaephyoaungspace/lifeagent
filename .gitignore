@@ -1,0 +1,30 @@
+
+[200~# Environment variables
+.env
+.env.*
+
+# Virtual environments
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/*
+
+# IDE
+.vscode/
+.idea/
