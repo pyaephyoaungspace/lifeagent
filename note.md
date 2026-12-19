@@ -18,3 +18,7 @@ uv add google-genai pydantic pydantic-settings
 uv add streamlit sqlmodel httpx apscheduler
 uv add --dev pytest pytest.cov ruff
 uv tree --depth 1
+uv run python
+uv run pytest
+uv run ruff check .
+uv run ruff format .
