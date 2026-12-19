@@ -1,7 +1,7 @@
-
-[200~# Environment variables
+# Environment variables
 .env
 .env.*
+!.env.example
 
 # Virtual environments
 .venv/

@@ -1,2 +1,5 @@
-def main() -> None:
-    print("Hello from lifeagent!")
+"""LifeAgent personal assistant."""
+
+from .main import main
+
+__all__ = ["main"]

@@ -20,5 +20,7 @@ uv add --dev pytest pytest.cov ruff
 uv tree --depth 1
 uv run python
 uv run pytest
+uv run pytest -v
 uv run ruff check .
 uv run ruff format .
+uv run ruff format --check .
