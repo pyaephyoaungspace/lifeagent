@@ -14,3 +14,7 @@ uv python pin 3.13
 uv init --package --python 3.13 lifeagent
 cd lifeagent
 uv sync 
+uv add google-genai pydantic pydantic-settings
+uv add streamlit sqlmodel httpx apscheduler
+uv add --dev pytest pytest.cov ruff
+uv tree --depth 1
